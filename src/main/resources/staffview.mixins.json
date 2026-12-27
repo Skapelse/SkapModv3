@@ -1,0 +1,17 @@
+{
+	"required": true,
+	"package": "com.staffview.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"CameraMixin",
+		"EntityMixin",
+		"GameRendererMixin",
+		"KeyboardInputMixin",
+		"MinecraftClientMixin",
+		"MouseMixin",
+		"WorldChunkMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

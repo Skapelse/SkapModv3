@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "staffview",
+	"version": "${version}",
+	"name": "StaffView",
+	"description": "ESP and freecam for your own singleplayer worlds.",
+	"authors": ["Server staff"],
+	"license": "All-Rights-Reserved",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.staffview.StaffViewClient"]
+	},
+	"mixins": ["staffview.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
